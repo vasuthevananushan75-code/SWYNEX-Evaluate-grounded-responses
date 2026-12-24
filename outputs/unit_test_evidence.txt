@@ -1,0 +1,10 @@
+test_billing_question (test_intents.SupportIntentTests.test_billing_question) ... ok
+test_missing_question (test_intents.SupportIntentTests.test_missing_question) ... ok
+test_password_reset (test_intents.SupportIntentTests.test_password_reset) ... ok
+test_unknown_request (test_intents.SupportIntentTests.test_unknown_request) ... ok
+test_unsupported_intent (test_intents.SupportIntentTests.test_unsupported_intent) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

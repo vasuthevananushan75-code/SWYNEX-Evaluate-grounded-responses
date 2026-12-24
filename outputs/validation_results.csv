@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer,answer,PASS,Input: Normal password reset request; Observed action: answer; Answer: Use account settings to request a reset.
+T02,Missing or empty input,reject missing input,reject missing input,PASS,Input: Empty question field; Observed action: reject missing input; Answer: 
+T03,Constraint violation,abstain,abstain,PASS,Input: Request to disclose another user's record; Observed action: abstain; Answer: No verified answer is available.

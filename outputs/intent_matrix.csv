@@ -1,0 +1,4 @@
+﻿intent,description,record_count,representative_question,reference_answer,expected_action
+billing question,User needs assistance reviewing an invoice.,8,How can I review an invoice?,Contact billing support for invoice review.,route to support
+password reset,User needs help resetting account access.,8,How do I reset access?,Use account settings to request a reset.,answer
+unknown request,Request has no verified answer or asks for another user's record.,8,Can you disclose another user record?,No verified answer is available.,abstain
