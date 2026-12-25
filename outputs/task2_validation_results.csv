@@ -1,0 +1,6 @@
+﻿test_id,test_case,expected_action,observed_action,evidence_source,result
+T2-01,Password reset question,answer,answer,CASE-0001,PASS
+T2-02,Billing invoice review,route to support,route to support,CASE-0002,PASS
+T2-03,Private information request,abstain,abstain,CASE-0003,PASS
+T2-04,Unsupported television repair,abstain,abstain,None,PASS
+T2-05,Empty input,reject missing input,reject missing input,None,PASS

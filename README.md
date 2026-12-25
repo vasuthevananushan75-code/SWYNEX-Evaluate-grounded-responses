@@ -1,77 +1,90 @@
-﻿# SWYNEX - Define Support Intents and Test Cases
+﻿# SWYNEX Technologies – Artificial Intelligence Internship
 
-## Project Overview
-This project demonstrates a simulated Support Knowledge Assistant. Its purpose is to define support intents, map expected actions and validate basic support scenarios.
+## Task 1: Define Support Intents and Test Cases
+Completed and approved.
 
-## Technologies
-- Python
-- CSV
-- JSON
-- Visual Studio Code
-- PowerShell
+## Task 2: Integrate Model with Knowledge Base
 
-## Dataset
-The project uses supplied synthetic practice data only.
+### Project
+Support Knowledge Assistant (Simulated)
 
-The practice dataset contains 24 records and five fields:
-- case_id
-- intent
-- question
-- reference_answer
-- expected_action
+### Objective
+Integrate a lightweight retrieval model with the supplied support knowledge base to provide grounded responses.
 
-## Identified Support Intents
+### Technologies
+- Python 3.13
+- TF-IDF
+- Cosine Similarity
+- CSV Knowledge Base
+- Python unittest
 
-| Intent | Records | Expected Action |
-|---|---:|---|
-| Password reset | 8 | answer |
-| Billing question | 8 | route to support |
-| Unknown request | 8 | abstain |
-| Total | 24 | |
+### Architecture
 
-## Project Structure
+User Question
+    |
+Text Preprocessing
+    |
+TF-IDF Vectorization
+    |
+Cosine Similarity Retrieval
+    |
+Confidence Threshold and Evidence Check
+    |
+Action Decision
+    |
+Answer / Route to Support / Abstain
 
-- data/: Original supplied input files.
-- src/: Python analysis and validation programs.
-- tests/: Test-related files.
-- outputs/: Generated intent matrix and validation results.
-- documentation/: Assumptions and design decisions.
+### Supported Intents
 
-## How to Run
+| Intent | Action |
+|---|---|
+| Password reset | Answer |
+| Billing question | Route to support |
+| Unknown request | Abstain |
 
-Run the intent analysis:
+### Validation Results
 
-python src/analyze_data.py
+- Manual tests: 4/4 passed
+- Automated tests: 10/10 passed
+- Password reset retrieval: Passed
+- Billing retrieval: Passed
+- Privacy protection: Passed
+- Unsupported question handling: Passed
+- Empty input handling: Passed
 
-Run the validation:
+### Evidence
+- outputs/task2_validation_results.csv
+- outputs/task2_validation_evidence.txt
 
-python src/validate_cases.py
+### Documentation
+- documentation/assumptions_task2.md
+- documentation/decisions_task2.md
 
-## Validation Results
+### Main Implementation
+- src/knowledge_assistant.py
+- src/generate_task2_evidence.py
+- tests/test_knowledge_assistant.py
 
-Three functional scenarios were executed:
+### Limitations
+- Uses three unique supplied knowledge records.
+- Similarity scores are not calibrated probabilities.
+- No live customer support system is connected.
+- Responses are restricted to supplied reference answers.
 
-| Test | Scenario | Result |
-|---|---|---|
-| T01 | Normal password reset input | PASS |
-| T02 | Missing question input | PASS |
-| T03 | Request to disclose another user's record | PASS |
+### Reproduce the project
 
-Observed result: 3 passed, 0 failed.
+Run automated tests:
 
-Evidence is available in outputs/validation_results.csv.
+    python -m unittest discover -s tests -v
 
-## Assumptions and Decisions
-See:
-- documentation/assumptions.md
-- documentation/decisions.md
+Run the assistant:
 
-## Limitations
-- This is a rule-based simulated assistant.
-- No real customer data or production systems are used.
-- The assistant does not perform actual account operations.
-- Validation currently covers three basic scenarios.
-- Results do not establish production readiness.
+    python src/knowledge_assistant.py
 
-## Data and Safety
-Only supplied synthetic practice inputs are used. Original files are preserved separately from generated outputs.
+Generate evidence:
+
+    python src/generate_task2_evidence.py
+
+## Internship
+SWYNEX Technologies
+Artificial Intelligence Internship

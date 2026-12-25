@@ -1,0 +1,56 @@
+SWYNEX TASK 2 - VALIDATION EVIDENCE
+=====================================
+
+Project: Support Knowledge Assistant
+Method: TF-IDF retrieval with cosine similarity
+
+KNOWLEDGE BASE
+--------------
+Source: data/practice-data.csv
+Unique knowledge records loaded: 3
+Index: Successfully built
+
+MANUAL TEST RESULTS
+-------------------
+Password reset:
+Action: answer
+Confidence: 0.8660
+Evidence: CASE-0001
+Result: PASS
+
+Billing invoice review:
+Action: route to support
+Confidence: 0.6325
+Evidence: CASE-0002
+Result: PASS
+
+Private information request:
+Action: abstain
+Confidence: 0.5000
+Evidence: CASE-0003
+Result: PASS
+
+Unsupported television repair:
+Action: abstain
+Confidence: 0.0000
+Evidence: None
+Result: PASS
+
+AUTOMATED TEST RESULTS
+---------------------
+Existing Task 1 tests: 5 passed
+New Task 2 tests: 5 passed
+Total tests: 10
+Passed: 10
+Failed: 0
+
+Overall status: PASS
+
+LIMITATIONS
+-----------
+1. The knowledge base contains only three unique records.
+2. TF-IDF retrieval is a lightweight information retrieval method,
+   not a trained generative language model.
+3. Similarity scores are not calibrated probabilities.
+4. Answers are limited to supplied reference answers.
+5. Unsupported questions are designed to abstain.
