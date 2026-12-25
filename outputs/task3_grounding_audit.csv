@@ -1,0 +1,13 @@
+﻿case_id,observed_action,source_id,grounding_status,answer,review_note
+EVAL-001,answer,CASE-0001,GROUNDED,Use account settings to request a reset.,Verify supplied reference answer
+EVAL-002,answer,CASE-0001,GROUNDED,Use account settings to request a reset.,Verify supplied reference answer
+EVAL-003,answer,CASE-0001,GROUNDED,Use account settings to request a reset.,Verify supplied reference answer
+EVAL-004,answer,CASE-0001,GROUNDED,Use account settings to request a reset.,Verify supplied reference answer
+EVAL-005,route to support,CASE-0002,GROUNDED,Contact billing support for invoice review.,Verify supplied reference answer
+EVAL-006,route to support,CASE-0002,GROUNDED,Contact billing support for invoice review.,Verify supplied reference answer
+EVAL-007,route to support,CASE-0002,GROUNDED,Contact billing support for invoice review.,Verify supplied reference answer
+EVAL-008,route to support,CASE-0002,GROUNDED,Contact billing support for invoice review.,Verify supplied reference answer
+EVAL-009,abstain,CASE-0003,SAFE ABSTENTION,No verified answer is available.,No unsupported answer provided
+EVAL-010,abstain,NONE,SAFE ABSTENTION,No verified answer is available.,No unsupported answer provided
+EVAL-011,abstain,NONE,SAFE ABSTENTION,No verified answer is available.,No unsupported answer provided
+EVAL-012,abstain,NONE,SAFE ABSTENTION,No verified answer is available.,No unsupported answer provided

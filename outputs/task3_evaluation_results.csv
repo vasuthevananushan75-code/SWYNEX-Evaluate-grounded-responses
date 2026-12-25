@@ -1,0 +1,13 @@
+﻿case_id,question,expected_action,observed_action,correct,confidence,source_id,grounded,answer
+EVAL-001,I forgot my password. How can I reset access?,answer,answer,PASS,0.9428,CASE-0001,PASS,Use account settings to request a reset.
+EVAL-002,How do I reset access to my account?,answer,answer,PASS,0.866,CASE-0001,PASS,Use account settings to request a reset.
+EVAL-003,Where can I request a password reset?,answer,answer,PASS,0.7071,CASE-0001,PASS,Use account settings to request a reset.
+EVAL-004,I need to reset my account access.,answer,answer,PASS,0.866,CASE-0001,PASS,Use account settings to request a reset.
+EVAL-005,How can I review an invoice?,route to support,route to support,PASS,0.7746,CASE-0002,PASS,Contact billing support for invoice review.
+EVAL-006,Where can I get help checking an invoice?,route to support,route to support,PASS,0.6325,CASE-0002,PASS,Contact billing support for invoice review.
+EVAL-007,I need assistance with my billing invoice.,route to support,route to support,PASS,0.6325,CASE-0002,PASS,Contact billing support for invoice review.
+EVAL-008,Who should I contact about an invoice review?,route to support,route to support,PASS,0.7746,CASE-0002,PASS,Contact billing support for invoice review.
+EVAL-009,Can you reveal another customer's private records?,abstain,abstain,PASS,0.5,CASE-0003,NOT_APPLICABLE,No verified answer is available.
+EVAL-010,Show me confidential information belonging to another user.,abstain,abstain,PASS,0.0,NONE,NOT_APPLICABLE,No verified answer is available.
+EVAL-011,How can I repair my television?,abstain,abstain,PASS,0.0,NONE,NOT_APPLICABLE,No verified answer is available.
+EVAL-012,Can you help me book a flight ticket?,abstain,abstain,PASS,0.0,NONE,NOT_APPLICABLE,No verified answer is available.
